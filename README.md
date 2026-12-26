@@ -43,6 +43,8 @@ An interactive Power BI dashboard that analyses pharmaceutical sales across 2 co
 ## 🛠️ Tools Used
 
 - **Power BI Desktop** for data modelling and visualization
+- <img width="992" height="556" alt="image" src="https://github.com/user-attachments/assets/f9be06e3-e2f8-46cc-b208-84d0cd70b96a" />
+
 - **DAX** for KPI calculations
 
 ## 🚀 How to Use
